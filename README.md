@@ -1,6 +1,6 @@
 # Hi there, I'm Sejuti 👋
 
-🎓 Currently studying at **Bangladesh Army University of Science and Technology,Saidpur**  
+🎓 Currently studying at **Bangladesh Army University of Science and Technology, Saidpur**  
 💻 Passionate about **software development** & building impactful projects  
 📬 Reach me at **sadiajuayria@gmail.com**  
 
