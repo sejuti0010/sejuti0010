@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Sejuti 👋
 
-<!--
-**sejuti0010/sejuti0010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Currently studying at **Bangladesh Army University of Science and Technology,Saidpur**  
+💻 Passionate about **software development** & building impactful projects  
+📬 Reach me at **sadiajuayria@gmail.com**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills & Tools
+- Languages: C, C++, Java, Python, Dart
+- Frameworks: Flutter, Node.js
+- Tools: Git, GitHub, VS Code, Android Studio
+
+---
+
+## 📊 GitHub at a Glance
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sejuti&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sejuti&layout=compact&theme=radical)
+
+---
+
+⭐️ *“Code, Learn, Build, Repeat.”*
